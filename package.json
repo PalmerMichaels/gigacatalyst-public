@@ -1,0 +1,22 @@
+{
+  "name": "gigacatalyst-public",
+  "version": "0.1.0",
+  "description": "Clean-room TypeScript demo for AI-style software personalization with synthetic data.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "npm run build && node --test \"dist/test/*.test.js\"",
+    "validate": "npm run build && node dist/src/scripts/validate.js",
+    "start": "node dist/src/server.js",
+    "dev": "npm run build && npm start"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.10",
+    "typescript": "^5.7.2"
+  }
+}
